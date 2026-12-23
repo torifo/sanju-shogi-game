@@ -76,3 +76,9 @@ npm run preview
 ```
 
 `BASE_PATH` を省略した場合は `/` が使われます。
+
+## ライセンス
+
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。
