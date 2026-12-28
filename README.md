@@ -64,7 +64,7 @@ npm run build
 npm run preview
 ```
 
-Node.js 22.12 以上を使用します。`dev` は開発サーバー、`preview` はビルドした `dist/` の確認用サーバーです。`typecheck` は型検査、`test` は Vitest、`build` は型検査と本番ビルドを行います。
+Node.js 22.22.2 以上（24 系は 24.15 以上）を使用します。`dev` は開発サーバー、`preview` はビルドした `dist/` の確認用サーバーです。`typecheck` は型検査、`test` は Vitest、`build` は型検査と本番ビルドを行います。
 
 ## GitHub Pages への公開
 
